@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+.env.*
+
+# Logs & reports
+reports/
+*.log
+
+# Data / models (large files)
+data/
+models/*.joblib
+models/*.pkl
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db

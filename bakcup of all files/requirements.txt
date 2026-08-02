@@ -1,0 +1,9 @@
+yfinance
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+ta
+python-telegram-bot==13.15
+requests
